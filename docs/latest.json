@@ -1,8 +1,8 @@
 {
  "run": "2026-11-28 18Z",
  "run_id": "20261128_18z",
- "generated_utc": "2026-11-29 04:02 UTC",
- "note": "Newest cycle 2026-11-29 00Z was still uploading at 03:50 UTC (a cycle is complete ~5 h after it starts), so the latest complete run is shown.",
+ "generated_utc": "2026-11-29 05:41 UTC",
+ "note": "Newest cycle 2026-11-29 00Z was still uploading at 05:31 UTC (a cycle is complete ~5 h after it starts), so the latest complete run is shown.",
  "days": [
   {
    "day": 1,
