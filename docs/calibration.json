@@ -432,7 +432,7 @@
  },
  "image": "calibration.png",
  "live_fit": {
-  "fitted_at": "2026-12-05 09:01 UTC",
+  "fitted_at": "2026-12-05 17:45 UTC",
   "train_from": "2024-11-01",
   "train_to": "2026-12-04",
   "fits": 330,
