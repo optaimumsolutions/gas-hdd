@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24 03:48 UTC",
+ "generated_utc": "2026-12-24 12:45 UTC",
  "min_n": 5,
  "target_coverage": 0.8,
  "runs_scored": 123,
@@ -1837,8 +1837,8 @@
   }
  ],
  "cpc": {
-  "n": 411,
-  "mae": 3.26,
+  "n": 412,
+  "mae": 3.27,
   "bias": -3.22
  },
  "storage": {
